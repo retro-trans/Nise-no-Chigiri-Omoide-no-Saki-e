@@ -1,0 +1,11 @@
+# the game, builds and patches
+*.iso
+*.xdelta
+incoming/
+# working files: original data, Japanese script, captures, emulator, test runs
+work/*
+!work/glossary/
+# built or downloaded tools
+tools/crilayla.dll
+tools/xdelta3.exe
+__pycache__/

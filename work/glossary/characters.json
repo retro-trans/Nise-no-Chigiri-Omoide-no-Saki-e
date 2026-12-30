@@ -1,0 +1,191 @@
+[
+ {
+  "ja": "白羽 真名",
+  "name": "Shiraha Mana",
+  "gender": "female",
+  "nickname": "Lady Envoy, Envoy, Princess, Kanade",
+  "position": "High-school archer from the present, Envoy of Bishamonten; heroine (name can be changed)",
+  "personality": "cheerful, easygoing, stubborn, kind",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "暁月",
+  "name": "Akatsuki",
+  "gender": "male",
+  "nickname": "",
+  "position": "Nokisaru ninja, next chief",
+  "personality": "rough, blunt, hot-tempered, soft underneath",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "翠炎",
+  "name": "Suien",
+  "gender": "male",
+  "nickname": "Sui",
+  "position": "Nokisaru ninja, flute player; reborn in the present as Sui",
+  "personality": "gentle, courteous",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "秋夜",
+  "name": "Shuuya",
+  "gender": "male",
+  "nickname": "Shuu",
+  "position": "Nokisaru ninja and healer",
+  "personality": "few words, dry, serious",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "雅刀",
+  "name": "Masato",
+  "gender": "male",
+  "nickname": "",
+  "position": "Nokisaru ninja, painter; came from the present as a child",
+  "personality": "aloof, wry, teasing",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "瑠璃丸",
+  "name": "Rurimaru",
+  "gender": "male",
+  "nickname": "Ruri",
+  "position": "Nokisaru boy ninja",
+  "personality": "bouncy, bright",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "小島 弥太郎",
+  "name": "Kojima Yatarou",
+  "gender": "male",
+  "nickname": "Demon Kojima",
+  "position": "Infantry commander of the Uesugi",
+  "personality": "hearty, loud, warm",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "刀儀 兼久",
+  "name": "Tougi Kanehisa",
+  "gender": "male",
+  "nickname": "Old Chief",
+  "position": "Former chief of the Nokisaru",
+  "personality": "stern, formal, honest",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "山本 勘助",
+  "name": "Yamamoto Kansuke",
+  "gender": "male",
+  "nickname": "Doukisai, Marishiten",
+  "position": "Strategist of the Takeda, ageless",
+  "personality": "smirking, arrogant, theatrical",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "上杉 政虎 / 謙信",
+  "name": "Uesugi Masatora / Kenshin",
+  "gender": "male",
+  "nickname": "Tora, Torachiyo, the Demon Lordling",
+  "position": "Lord of Echigo",
+  "personality": "frank, warm, poetic, noble",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "武田 信玄",
+  "name": "Takeda Shingen",
+  "gender": "male",
+  "nickname": "",
+  "position": "Lord of Kai",
+  "personality": "boisterous",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "綾姫",
+  "name": "Ayahime",
+  "gender": "female",
+  "nickname": "Demon Princess",
+  "position": "Kojima's sister",
+  "personality": "brisk, soldierly, caring",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "白羽 あや",
+  "name": "Shiraha Aya",
+  "gender": "female",
+  "nickname": "Sis",
+  "position": "Mana's older sister, Kenshin fan",
+  "personality": "chatty",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "水輪",
+  "name": "Minawa",
+  "gender": "male",
+  "nickname": "",
+  "position": "Boy of the spring",
+  "personality": "grave, dreamlike",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "高坂 弾正",
+  "name": "Kousaka Danjou",
+  "gender": "male",
+  "nickname": "",
+  "position": "Takeda commander",
+  "personality": "loyal, stiff",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "蛇陣",
+  "name": "Jajin",
+  "gender": "male",
+  "nickname": "",
+  "position": "Takeda ninja",
+  "personality": "venomous, camp, ladylike speech",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "鱗童子",
+  "name": "Urokodouji",
+  "gender": "male",
+  "nickname": "",
+  "position": "Takeda water ninja",
+  "personality": "cold",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "傀儡丸",
+  "name": "Kugutsumaru",
+  "gender": "male",
+  "nickname": "",
+  "position": "Takeda ninja, giant",
+  "personality": "dull, battle-happy; speaks in capitals",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "千両",
+  "name": "Senryou",
+  "gender": "male",
+  "nickname": "",
+  "position": "Swordsman",
+  "personality": "ambitious",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "艶乃",
+  "name": "Tsuyano",
+  "gender": "female",
+  "nickname": "",
+  "position": "Maid of Ayahime and kunoichi",
+  "personality": "composed",
+  "source": "https://ja.wikipedia.org/wiki/二世の契り"
+ },
+ {
+  "ja": "奏",
+  "name": "Kanade",
+  "gender": "female",
+  "nickname": "",
+  "position": "Village girl, Mana's former self",
+  "personality": "gentle",
+  "source": "game script, route 7xx"
+ }
+]
