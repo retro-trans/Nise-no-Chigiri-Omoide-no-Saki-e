@@ -1,5 +1,7 @@
 # Changelog
-## Unreleased (repository, no change to the patch)
+## 0.8.0 (2026-12-31, first public release)
+The patched image is identical to test build 0.1.1 (SHA-1 0dbe987767dcdecc2e8decd7a143ea28d7562194); only the version number is new.
+- Patch: `Nise-no-Chigiri-Omoide-no-Saki-e-English-v0.8.0.xdelta`, listed in the Retro Trans Automatic catalog.
 - `tools/setup_source.py`: prepares a fresh clone for building from your own disc image. The committed copies now also hold names, labels and movie captions.
 - `tools/images.py`: builds without the map capture; the three map tutorial pictures then stay in Japanese.
 - README and licenses.

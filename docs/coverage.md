@@ -1,6 +1,6 @@
 # Coverage of the built image
 
-Written by `tools/verify_iso.py` from `test.iso` (0.1.1).
+Written by `tools/verify_iso.py` from `test.iso` (0.8.0, identical to test build 0.1.1).
 
 | Category | Records | Result |
 |---|---|---|

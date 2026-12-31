@@ -14,8 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**The patch has not been published yet.** The current version, 0.1.1, is a test build, so there is nothing to download for now.
-If you have your own copy of the game, you can [build it yourself](#translate-it). It covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Nise-no-Chigiri-Omoide-no-Saki-e/releases/tag/v0.8.0)**, the first public one. It covers:
 
 - All story text: 27,782 pages and choices.
 - Names, places, glossary, fortunes, music and voice lists, and chapter synopses.
@@ -25,9 +24,12 @@ If you have your own copy of the game, you can [build it yourself](#translate-it
 
 ### Apply
 
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, click
+**Refresh catalog**, select your Japanese `.iso`, choose **Latest** and click **Patch**. Or patch it yourself:
+
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PSP | Japanese, ULJM-05915, version 1.02 | plain `.iso` image | not published yet (0.1.1) |
+| PSP | Japanese, ULJM-05915, version 1.02 | plain `.iso` image (unpack a CSO first) | `Nise-no-Chigiri-Omoide-no-Saki-e-English-v0.8.0.xdelta` |
 
 The limited edition (ULJM-05914) and other disc versions have not been checked. Your image must match these values:
 
@@ -38,7 +40,11 @@ The limited edition (ULJM-05914) and other disc versions have not been checked. 
 | MD5 | `245c59a3f9cd301456b6cb2cb27c5e4e` |
 | SHA-256 | `7c98e3e49e751c891dbee34ed5dec6e29fb35a202d2e5b750fbd0b0c43b01d18` |
 
-The patched 0.1.1 image has the SHA-1 `0dbe987767dcdecc2e8decd7a143ea28d7562194`.
+Use Delta Patcher, or xdelta3 on the command line:
+
+    xdelta3 -d -s "Nise no Chigiri (Japan).iso" Nise-no-Chigiri-Omoide-no-Saki-e-English-v0.8.0.xdelta "Nise no Chigiri (English v0.8.0).iso"
+
+The result must have the SHA-1 `0dbe987767dcdecc2e8decd7a143ea28d7562194`.
 
 - **Start the patched game from a cold boot.** Emulator save states keep the old program in memory.
 - Saves from the Japanese version have not been tested.
@@ -68,7 +74,7 @@ python tools/scenes.py extract                                      # list the J
 python tools/check.py 121                                           # check a script: tags, width, characters
 python tools/build.py                                               # build work/output/test.iso
 python tools/verify_iso.py                                          # read the image back and compare every page
-python tools/package.py 0.1.1                                       # make the xdelta patch and test it
+python tools/package.py 0.8.0                                       # make the xdelta patch and test it
 python tools/strip_jp.py                                            # update translation/en, the copy kept in git
 ```
 

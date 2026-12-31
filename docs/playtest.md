@@ -1,4 +1,5 @@
-# Playtest of 0.1.1 (headless PPSSPP, muted; not tested on a real PSP)
+# Playtest of 0.8.0 (headless PPSSPP, muted; not tested on a real PSP)
+Release 0.8.0 is the same image as test build 0.1.1, the number used below.
 Translation coverage is in `docs/coverage.md`; this file is only about what was seen running. The full log with pictures is in
 `work/playtests/nise-no-chigiri-20261230-1930/` (`report.md`, `index.html`), which is kept locally because it contains game pictures.
 

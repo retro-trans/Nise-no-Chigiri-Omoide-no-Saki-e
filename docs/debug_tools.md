@@ -26,7 +26,7 @@ Python 3.11 64-bit, run from the project folder. The emulator is the project's o
 | Archive playtest pictures | `python tools/shots_add.py STAGE BUILD "name|screen|route|note|bug|result"` for the run named in `work/playtests/CURRENT` |
 | Original credits not covered by a caption | `python tools/caption_gaps.py` (all nine endings, under a minute) |
 | Apply reviewed rows | `python tools/review.py apply FILE... [--write]`; `show 121:120` prints a row with its Japanese |
-| Make and verify the patch | `python tools/package.py 0.1.1 [iso]` (applies it to the clean source and compares) |
+| Make and verify the patch | `python tools/package.py 0.8.0 [iso]` (applies it to the clean source and compares) |
 | Copies without Japanese for git | `python tools/strip_jp.py` -> `translation/en/*.en.json` |
 | Disassemble the program | `python tools/eb.py dis C5EB8 40` |
 
